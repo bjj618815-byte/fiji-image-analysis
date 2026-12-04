@@ -1,0 +1,5 @@
+name: "fiji_image_analysis"
+title: "Fiji Image Analysis"
+description: "Analyze scientific images with a local headless Fiji/ImageJ install: count cells and particles, measure fluorescence intensity, split channels, add scale bars and run batch macros. Use for 显微图像分析、细胞计数、荧光强度、Fiji、ImageJ requests."
+category: "Work and knowledge"
+include_in_prompt: true
